@@ -12,7 +12,7 @@ async function bootstrap() {
     allowedHeaders: ['Content-Type', 'Authorization', 'X-Requested-With'],
   });
 
-  await app.listen(4000);
+  await app.listen(process.env.PORT || 4000);
 
   console.log(`
 Application is running on: http://localhost:4000
